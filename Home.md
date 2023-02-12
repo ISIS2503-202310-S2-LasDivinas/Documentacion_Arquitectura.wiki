@@ -3,15 +3,10 @@
 ## Equipo 5: Las Divinas
 
 ### Integrantes
-
-Federico Melo Barrero  - 202021525
-
-Mariana Ruiz Giraldo  - 202011140
-
-Ana Sofia Padilla Daza  - 202021748
-
-Juan Sebastian Nuñez Cortes  - 202021672
-
+- Federico Melo Barrero. Código: 202021525.
+- Mariana Ruiz Giraldo. Código: 202011140.
+- Ana Sofia Padilla Daza. Código: 202021748.
+- Juan Sebastián Núñez Cortés. Código: 202021672.
 
 ### Reglas de Funcionamiento
 A continuación se estipulan las reglas del equipo. Todos los integrantes se comprometen a seguir las siguientes acciones.
