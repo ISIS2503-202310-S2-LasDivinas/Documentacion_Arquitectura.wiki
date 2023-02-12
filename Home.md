@@ -1,16 +1,12 @@
-![](https://static.wixstatic.com/media/406eda_d3527c250bf5419e9c98908dad16b52e~mv2.jpg/v1/fill/w_280,h_126,al_c,q_80,usm_0.66_1.00_0.01/logo-nidoo.webp)
 # Arquitectura y Diseño de Software
 
 ## Equipo 1
 
 ### _Integrantes_
-Nombre1 Apellido1  - codigo1
-
-Nombre2 Apellido2  - codigo2
-
-Nombre3 Apellido3  - codigo3
-
-Nombre4 Apellido4  - codigo4
+Federico Melo Barrero  - 202021525
+Mariana Ruiz Giraldo  - 202011140
+Ana Sofia Padilla Daza  - 202021748
+Juan Sebastian Nuñez Cortes  - 202021672
 
 ### _Reglas de Funcionamiento_
 1. Comunicación: El grupo se va a comunicar por medio de whatsapp.
