@@ -9,7 +9,7 @@
 - Juan Sebastián Núñez Cortés. Código: 202021672.
 
 ### Reglas de Funcionamiento
-A continuación se estipulan las reglas del equipo. Todos los integrantes se comprometen a seguir las siguientes acciones.
+A continuación se estipulan las reglas del equipo. Todos los integrantes se comprometen a cumplir las siguientes acciones.
 
 - Para cada entrega acordar quién y cuándo hace _push_ a _master_ en Github, de modo que no se entreguen errores. Para esto se crearán ramas individuales para cada integrante y luego una en la que se unifique todo antes de hacer el push final a master.
 - Definir una fecha de entrega interna previa a la fecha de entrega de la clase, para la cual todos los integrantes tendrán que tener su parte del trabajo lista según lo acordado. 
