@@ -17,7 +17,7 @@ A continuación se estipulan las reglas del equipo. Todos los integrantes se com
 - Establecer acuerdos para que el trabajo sea distribuido de acuerdo a la carga de cada estudiante. De tal manera que si una semana alguien tiene mucha carga, esa semana no tenga tanto trabajo por parte de esta clase y lo pueda reponer en semanas posteriores.
 
 ### Indice
-* #### [Actas de Laboratorio](https://github.com/ISIS2503/ISIS2503_documentacion_arquitectura/wiki/Actas-de-Laboratorio)
-* #### [Documentación de Arquitectura](https://github.com/ISIS2503/ISIS2503_documentacion_arquitectura/wiki/Documentacion-de-Arquitectura)
-* #### [Sprints](https://github.com/ISIS2503/ISIS2503_documentacion_arquitectura/wiki/Sprints)
+* #### [Actas de Laboratorio](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Actas-de-Laboratorio)
+* #### [Documentación de Arquitectura](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Documentacion-de-Arquitectura)
+* #### [Sprints](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Sprints)
 
