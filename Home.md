@@ -3,9 +3,13 @@
 ## Equipo 1
 
 ### _Integrantes_
+
 Federico Melo Barrero  - 202021525
+
 Mariana Ruiz Giraldo  - 202011140
+
 Ana Sofia Padilla Daza  - 202021748
+
 Juan Sebastian Nuñez Cortes  - 202021672
 
 ### _Reglas de Funcionamiento_
