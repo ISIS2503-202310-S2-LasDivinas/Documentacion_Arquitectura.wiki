@@ -1,8 +1,8 @@
 # Arquitectura y Diseño de Software
 
-## Equipo 1
+## Equipo 5: Las Divinas
 
-### _Integrantes_
+### Integrantes
 
 Federico Melo Barrero  - 202021525
 
@@ -13,7 +13,7 @@ Ana Sofia Padilla Daza  - 202021748
 Juan Sebastian Nuñez Cortes  - 202021672
 
 
-### _Reglas de Funcionamiento_
+### Reglas de Funcionamiento
 A continuación se estipulan las reglas del equipo. Todos los integrantes se comprometen a seguir las siguientes acciones.
 
 - Para cada entrega acordar quién y cuándo hace _push_ a _master_ en Github, de modo que no se entreguen errores. Para esto se crearán ramas individuales para cada integrante y luego una en la que se unifique todo antes de hacer el push final a master.
@@ -21,7 +21,7 @@ A continuación se estipulan las reglas del equipo. Todos los integrantes se com
 - Establecer una comunicación eficiente por varios medios (principalmente WhatsApp) en dónde cada integrante se compromete a anunciar cualquier inconveniente y/o pregunta, de modo que todo el grupo esté enterado.
 - Establecer acuerdos para que el trabajo sea distribuido de acuerdo a la carga de cada estudiante. De tal manera que si una semana alguien tiene mucha carga, esa semana no tenga tanto trabajo por parte de esta clase y lo pueda reponer en semanas posteriores.
 
-### _Indice_
+### Indice
 * #### [Actas de Laboratorio](https://github.com/ISIS2503/ISIS2503_documentacion_arquitectura/wiki/Actas-de-Laboratorio)
 * #### [Documentación de Arquitectura](https://github.com/ISIS2503/ISIS2503_documentacion_arquitectura/wiki/Documentacion-de-Arquitectura)
 * #### [Sprints](https://github.com/ISIS2503/ISIS2503_documentacion_arquitectura/wiki/Sprints)
