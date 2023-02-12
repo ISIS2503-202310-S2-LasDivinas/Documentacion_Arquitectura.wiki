@@ -12,6 +12,7 @@ Ana Sofia Padilla Daza  - 202021748
 
 Juan Sebastian Nuñez Cortes  - 202021672
 
+
 ### _Reglas de Funcionamiento_
 1. Comunicación: El grupo se va a comunicar por medio de whatsapp.
 
