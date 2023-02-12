@@ -14,13 +14,12 @@ Juan Sebastian Nuñez Cortes  - 202021672
 
 
 ### _Reglas de Funcionamiento_
-1. Comunicación: El grupo se va a comunicar por medio de whatsapp.
+A continuación se estipulan las reglas del equipo. Todos los integrantes se comprometen a seguir las siguientes acciones.
 
-2. Reuniones: Todas las semanas habrán reuniones, es necesario que cada integrante saque el tiempo para avanzar en el proyecto.
-
-3. Manejo de la carga: Tener una comunicación efectiva para evitar conflicto y manejar el estrés. 
-
-Nota: Las reuniones extracurriculares se harán una en el sector de unicentro y cedritos.
+- Para cada entrega acordar quién y cuándo hace _push_ a _master_ en Github, de modo que no se entreguen errores. Para esto se crearán ramas individuales para cada integrante y luego una en la que se unifique todo antes de hacer el push final a master.
+- Definir una fecha de entrega interna previa a la fecha de entrega de la clase, para la cual todos los integrantes tendrán que tener su parte del trabajo lista según lo acordado. 
+- Establecer una comunicación eficiente por varios medios (principalmente WhatsApp) en dónde cada integrante se compromete a anunciar cualquier inconveniente y/o pregunta, de modo que todo el grupo esté enterado.
+- Establecer acuerdos para que el trabajo sea distribuido de acuerdo a la carga de cada estudiante. De tal manera que si una semana alguien tiene mucha carga, esa semana no tenga tanto trabajo por parte de esta clase y lo pueda reponer en semanas posteriores.
 
 ### _Indice_
 * #### [Actas de Laboratorio](https://github.com/ISIS2503/ISIS2503_documentacion_arquitectura/wiki/Actas-de-Laboratorio)
