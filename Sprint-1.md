@@ -3,7 +3,7 @@
 * #### [Restricciones de negocio](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Restricciones-de-negocio)
 * #### [Restricciones de tecnología](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Restricciones-de-tecnolog%C3%ADa)
 * #### [DoD](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Definition-of-Done)
-* #### [DoR]
+* #### [DoR](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Definition-of-Ready)
 * #### [Modelo de Contexto]
 * #### [Modelo de Dominio]
 * #### [Modelo de Componentes]
