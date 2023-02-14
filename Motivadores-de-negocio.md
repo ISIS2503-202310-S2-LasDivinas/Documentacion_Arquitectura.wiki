@@ -1,2 +1,3 @@
 |Motivador|Stakeholder|Prioridad|Historias de Usuario asociadas|
+|---|---|---|---|
 |Motivador 1 (M1): Proveer el servicio de Widmy a una nueva EPS cada año, para así poder avanzar hacia el objetivo de unificar las historias clínicas de todo el país. | - Gerente de la EPS. - Superintendencia de salud |Alta | - Como médico yo quiero revisar y guardar el historial de exámenes médicos pertinentes de los pacientes de forma que pueda basarme en ellos para diagnóstico y evitar repetirlos innecesariamente - Yo como desarrollador de software quiero asegurar la comunicación segura por medio de https, encriptación de datos y controles de acceso de forma que la información de los pacientes este debidamente asegurada. |
