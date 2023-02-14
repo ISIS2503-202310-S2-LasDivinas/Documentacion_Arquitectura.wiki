@@ -9,5 +9,4 @@
 * #### Modelo de Componentes
 * #### Modelo de Despliegue
 * #### Backlog ASRs en herramienta de planeación
-* #### Actas de trabajo en equipo
-* #### Organización de la wiki en repositorio 
+* #### Actas de trabajo en equipo (https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Actas-de-Laboratorio)
