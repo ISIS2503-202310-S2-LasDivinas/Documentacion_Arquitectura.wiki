@@ -2,11 +2,11 @@
 * #### [Motivadores de negocio](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Motivadores-de-negocio)
 * #### [Restricciones de negocio](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Restricciones-de-negocio)
 * #### [Restricciones de tecnología](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Restricciones-de-tecnolog%C3%ADa)
-* #### DoD
-* #### DoR
-* #### Modelo de Contexto
-* #### Modelo de Dominio
-* #### Modelo de Componentes
-* #### Modelo de Despliegue
-* #### Backlog ASRs en herramienta de planeación
-* #### Actas de trabajo en equipo (https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Actas-de-Laboratorio)
+* #### [DoD]
+* #### [DoR]
+* #### [Modelo de Contexto]
+* #### [Modelo de Dominio]
+* #### [Modelo de Componentes]
+* #### [Modelo de Despliegue]
+* #### [Backlog ASRs en herramienta de planeación]
+* #### [Actas de trabajo en equipo](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Actas-de-Laboratorio)
