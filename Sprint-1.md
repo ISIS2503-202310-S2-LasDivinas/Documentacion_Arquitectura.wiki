@@ -8,5 +8,5 @@
 * #### [Modelo de Dominio]
 * #### [Modelo de Componentes]
 * #### [Modelo de Despliegue]
-* #### [Backlog ASRs en herramienta de planeación]
+* #### [Backlog ASRs en herramienta de planeación] (https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Backlog-ASRs)
 * #### [Actas de trabajo en equipo](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Actas-de-Laboratorio)
