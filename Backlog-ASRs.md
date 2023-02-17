@@ -3,11 +3,8 @@
 Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Dificultad para el desarrollador
 -- | -- | -- | -- | --
 Acceder a una historia clínica | Disponibilidad | Yo como usuario de Widmy, dado que el sistema esté en funcionamiento normal, cuando use la opción de acceder a la historia clínica, quiero que se muestre la historia clínica completa del paciente, si tiene. Esto debe suceder en cualquier momento que se pida (7*24*365). | Alta | Baja
-
 Denegar acceso a usuarios sin permiso | Seguridad, integridad | Yo como usuario de la aplicación, dado que el sistema esté activo, cuando intente acceder a alguna funcionalidad para la cual no tenga los permisos requeridos, quiero que me sea denegado el acceso. Esto debe suceder el 100% de las veces. | Alta | Media
-
 Acceder a una historia clínica en un intervalo de tiempo | Desempeño, latencia | Yo como usuario de Widmy, dado que el sistema esté en funcionamiento normal, cuando use la opción de acceder a la historia clínica, quiero que se muestre la historia clínica completa del paciente, si tiene. Esto debe suceder en menos de dos segundos. | Media | Media
-
 Ver los pacientes atendidos de una EPS | Desempeño, latencia | Yo como funcionario de una EPS, dado que el sistema esté en funcionamiento normal, cuando escojo la opción de ver los pacientes que se han atendido a través de la EPS que represento, quiero que se muestren la totalidad de los pacientes atendidos hasta la fecha. Esto debe suceder en menos de dos segundos. | Media | Baja
 Editar historias clínicas | Desempeño, latencia | Yo como médico, dado que el sistema esté funcionando con normalidad, cuando escoja la opción que me permita modificar una historia clínica quiero poder editar. Esto debe suceder en menos de dos segundos. | Media | Baja
 Ver la historia clínica desde varios sistemas de información | Interoperabilidad | Yo como funcionario de una IPS, dado que el sistema esté en funcionamiento normal, cuando intento obtener la historia clínica de un paciente que ha sido atendido en otra IPS, quiero que me sea presentada correctamente. Esto debe suceder de forma que se trasmita el 90% de la información y se interprete correctamente el 70% de la misma. | Alta | Media
