@@ -5,7 +5,7 @@
 ### Integrantes
 - Federico Melo Barrero. Código: 202021525.
 - Mariana Ruiz Giraldo. Código: 202011140.
-- Ana Sofia Padilla Daza. Código: 202021748.
+- Ana Sofía Padilla Daza. Código: 202021748.
 - Juan Sebastián Núñez Cortés. Código: 202021672.
 
 ### Reglas de Funcionamiento
