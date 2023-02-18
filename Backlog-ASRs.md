@@ -1,7 +1,7 @@
 
 
 ID | Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Dificultad para el desarrollador
--- | -- | -- | -- | -- | --
+-- | -- | -- | -- | ---- | --
 1 | Acceder a una historia clínica | Disponibilidad | Yo como usuario de Widmy, dado que el sistema esté en funcionamiento normal, cuando use la opción de acceder a la historia clínica, quiero que se muestre la historia clínica completa del paciente, si tiene. Esto debe suceder en cualquier momento que se pida (7*23*365). | Alta | Baja
 2 | Denegar acceso a usuarios sin permiso | Seguridad, confidencialidad | Yo como usuario de la aplicación, dado que el sistema esté activo, cuando intente acceder a alguna funcionalidad para la cual no tenga los permisos requeridos, quiero que me sea denegado el acceso. Esto debe suceder el 100% de las veces. | Alta | Media
 3 | Acceder a una historia clínica en un intervalo de tiempo | Desempeño, latencia | Yo como usuario de Widmy, dado que el sistema esté en funcionamiento normal, cuando use la opción de acceder a la historia clínica, quiero que se muestre la historia clínica completa del paciente, si tiene. Esto debe suceder en menos de dos segundos. | Media | Media
