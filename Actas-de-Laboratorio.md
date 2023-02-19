@@ -1,5 +1,6 @@
 ### Sprint 1
 #### [Acta 12/02/23](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Acta-12-02-23)
+#### [Acta 19/02/23](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Acta-19-02-23)
 [//]: # " #### [Acta 24/08/18](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Acta-24-08-18)"
 
 [//]: # " ### Sprint 2"
