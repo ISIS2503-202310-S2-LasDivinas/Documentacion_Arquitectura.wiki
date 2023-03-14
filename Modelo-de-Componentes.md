@@ -4,6 +4,10 @@ Se muestra el modelo de componentes actualizado, orientado a los ASR seleccionad
 
 ![M Componentes 3Tier](https://user-images.githubusercontent.com/88688814/225005282-be3401a7-de73-4abf-8f62-e8091b92d4cf.png)
 
+Aunque resulta poco evidente en el modelo de componentes, puesto que no es la vista idónea para representar eso (véase para este propósito el modelo de despliegue), el modelo se realiza pensando en dos tácticas, en particular: 
+- Incremento de recursos mediante múltiples copias de procesamiento. La táctica se hace evidente en el diagrama mediante la existencia de varias instancias en las que se despliegan los mismos componentes, más para aquellos que más demanda tienen.
+- Manejo de los recursos mediante priorización de eventos. En concreto, se priorizará la consulta y edición de historias médicas sobre cualquier otra operación o transacción en la aplicación.
+
 ## Sprint 1: Versión anterior del modelo de despliegue
 
 Se muestra continuación una imagen del Modelo de Componentes creado que corresponde a nuestra visión de arquitectura sobre la empresa WIDMY.
