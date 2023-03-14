@@ -1,3 +1,10 @@
+## ASR seleccionados para Sprint 2
+ID | Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Dificultad para el desarrollador
+-- | -- | -- | -- | -- | --
+1 | Acceder a una historia clínica | Disponibilidad | FALTA | Alta | Baja
+
+## ASR originales
+
 ID | Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Dificultad para el desarrollador
 -- | -- | -- | -- | -- | --
 1 | Acceder a una historia clínica | Disponibilidad | Yo como usuario de Widmy, dado que el sistema esté en funcionamiento normal, cuando use la opción de acceder a la historia clínica, quiero que se muestre la historia clínica completa del paciente, si tiene. Esto debe suceder en cualquier momento que se pida (7\*23\*365). | Alta | Baja
