@@ -1,4 +1,16 @@
-Se muestra continuación una imagen del Modelo de Despliegue creado que corresponde a nuestra visión de arquitectura sobre la empresa WIDMY. Adicionalmente se incluye un link a Lucidchart en el cual se encuentra el diagrama original.
+## Sprint 2: Modelo de despliegue actualizado con estilo de arquitectura _3-Tier_
+
+Se muestra el modelo de despliegue actualizado, orientado a los ASR seleccionados en el Sprint 2 y dirigido a mejorar el desempeño de la aplicación. Se eligió el uso del estilo _3-Tier_ (3 niveles), de la familia componente-conector y en particular de la subfamilia llamado-retorno (de acuerdo con la clasificación dada en clase; nótese que la subfamilia puede variar según la bibliografía consultada).}
+
+![M Componentes 3Tier](https://user-images.githubusercontent.com/88688814/225003243-a9432d77-26a8-426d-9c71-84beb8457625.png)
+
+Al igual que antes, se verifica que el presupuesto no sobrepasa los $9000 USD anual, por lo que la inversión en Cloud se mantiene por debajo del 25% de los ingresos, con la planta actual de 300 médicos cada uno aportando $10 USD mensual: 
+
+<img width="263" alt="image" src="https://user-images.githubusercontent.com/88688814/225003934-35f16fcf-87a3-45cf-9297-542c1ab9ab33.png">
+
+## Sprint 1: Versión anterior del modelo de despliegue
+
+Se muestra continuación una imagen del Modelo de Despliegue creado que corresponde a nuestra visión de arquitectura sobre la empresa WIDMY. 
 
 ![M Despliegue](https://user-images.githubusercontent.com/88688814/219819902-81bb42b8-2047-4493-80db-0e7175a122cd.png)
 
