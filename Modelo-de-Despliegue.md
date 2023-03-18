@@ -5,7 +5,7 @@ Se muestra el modelo de despliegue actualizado, orientado a los ASR seleccionado
 ![M  Despliegue](https://user-images.githubusercontent.com/85649102/226102318-b58ae9e8-140a-45c7-b67d-e93b7d48a761.png)
 
 Nótese que se hace uso de dos tácticas, en particular: 
-- Incremento de recursos mediante múltiples copias de procesamiento. La táctica se hace evidente en el diagrama mediante la existencia de varias instancias en las que se despliegan los mismos componentes, más para aquellos que más demanda tienen.
+- Incremento de recursos mediante múltiples copias de procesamiento. La táctica se hace evidente en el diagrama mediante la existencia de varias instancias en las que se despliegan los mismos componentes.
 - Manejo de los recursos mediante priorización de eventos. En concreto, se priorizará la consulta y edición de historias médicas sobre cualquier otra operación o transacción en la aplicación.
 
 ## Sprint 1: Versión anterior del modelo de despliegue
