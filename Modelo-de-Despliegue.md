@@ -2,7 +2,7 @@
 
 Se muestra el modelo de despliegue actualizado, orientado a los ASR seleccionados en el Sprint 2 y dirigido a mejorar el desempeño de la aplicación. Se eligió el uso del estilo _3-Tier_ (3 niveles), de la familia componente-conector y en particular de la subfamilia llamado-retorno (de acuerdo con la clasificación dada en clase; nótese que la subfamilia puede variar según la bibliografía consultada).
 
-![image][M  Despliegue](https://user-images.githubusercontent.com/85649102/226102084-21de795b-5acd-49f8-935f-8abd75c953f3.png)
+<img>[M  Despliegue](https://user-images.githubusercontent.com/85649102/226102084-21de795b-5acd-49f8-935f-8abd75c953f3.png)</img>
 
 Nótese que se hace uso de dos tácticas, en particular: 
 - Incremento de recursos mediante múltiples copias de procesamiento. La táctica se hace evidente en el diagrama mediante la existencia de varias instancias en las que se despliegan los mismos componentes, más para aquellos que más demanda tienen.
