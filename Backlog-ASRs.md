@@ -1,7 +1,7 @@
 ## ASR Sprint 3
 ID | Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Dificultad para el desarrollador
 -- | -- | -- | -- | -- | --
-1 |  | Disponibilidad | Yo como médico, dado que el sistema esté en funcionamiento normal, cuando ocurra una falla en una historia clínica, quiero que el sistema sea capaz de detectarla. Esto debe suceder en menos de 2 segundos. | -- | --
+1 | Detectar falla en historia clinica | Disponibilidad | Yo como médico, dado que el sistema esté en funcionamiento normal, cuando ocurra una falla en una historia clínica, quiero que el sistema sea capaz de detectarla. Esto debe suceder en menos de 2 segundos. | -- | --
 2 |  | Disponibilidad | Yo como personal administrativo, dado que el sistema esté en funcionamiento normal, cuando ocurra una falla en la creación de un paciente, quiero que el sistema sea capaz de detectarla el 100% de las veces. | -- | --
 3 |  | Disponibilidad | Yo como médico, dado que el sistema esté en funcionamiento normal, cuando ocurra una falla en la modificación de una historia clínica, quiero que el sistema sea capaz de corregirla. Esto debe suceder el 80% de las veces. | -- | --
 4 |  | Disponibilidad | Yo como personal de enfermería, dado que el sistema esté en funcionamiento normal, cuando ocurra una falla al hacer una adenda quiero que el sistema sea capaz de detectarla en menos de 2 segundos. | -- | --
