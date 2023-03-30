@@ -1,6 +1,6 @@
 ## Sprint 3: Modelo de componentes actualizado, aplicando la táctica 
 
-![M Componentes - Monitor](https://user-images.githubusercontent.com/88688814/228977925-e2e8ae56-ce6a-4e2c-8492-9889b21bb7ea.png)
+![M Componentes - Monitor](https://user-images.githubusercontent.com/88688814/228978431-824f80cf-39ae-4afd-a480-4989d3516e8b.png)
 
 Tanto el modelo de componentes, arriba expuesto, como el modelo de despliegue, se rediseñaron teniendo en mente la aplicación de las siguientes tácticas de arquitectura orientadas a favorecer la disponibilidad:
 - Detección: Monitoreo, en concreto, votación, haciendo uso del patrón *Triple Modular Redundancy*. Se tendrán tres instancias, de forma que sea posible detectar una falla en caso que una de las instancias produzca resultados discordantes con las otras 2.
