@@ -1,4 +1,4 @@
-## Sprint 3: Modelo de componentes actualizado, aplicando la táctica 
+## Sprint 3: Modelo de componentes actualizado
 
 ![M Componentes - Monitor](https://user-images.githubusercontent.com/88688814/228978960-1da182b0-51fb-408c-90b1-e4dee30aec21.png)
 
