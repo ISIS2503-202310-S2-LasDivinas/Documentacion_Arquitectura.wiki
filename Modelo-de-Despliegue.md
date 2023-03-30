@@ -1,3 +1,11 @@
+## Sprint 3: Modelo de Despliegue actualizado
+
+![M Despliegue - Sprint 3](https://user-images.githubusercontent.com/88688814/228985451-74797c5e-4260-4f06-b883-d532356c22f9.png)
+
+El modelo de despliegue, arriba expuesto, está adecuado para posibilitar la aplicación de las siguientes tácticas de arquitectura orientadas a favorecer la disponibilidad:
+- Detección: Se agrega un monitor para aplicar la táctica de votación, haciendo uso del patrón *Triple Modular Redundancy*. Se tendrán tres instancias, de forma que sea posible detectar una falla en caso que una de las instancias produzca resultados discordantes con las otras 2.
+- Corrección: Se usa la táctica *spare*, haciendo uso de Redundancia activo/activo (*Hot spare*). Además del componente principal, paralelamente se ejecutarán otros dos que procesan las mismas peticiones sincrónicamente. Así pues, si el principal falla, alguno de los redundantes completa las operaciones vigentes.
+
 ## Sprint 2: Modelo de despliegue actualizado con estilo de arquitectura _3-Tier_
 
 Se muestra el modelo de despliegue actualizado, orientado a los ASR seleccionados en el Sprint 2 y dirigido a mejorar el desempeño de la aplicación. Se eligió el uso del estilo _3-Tier_ (3 niveles), de la familia componente-conector y en particular de la subfamilia llamado-retorno (de acuerdo con la clasificación dada en clase; nótese que la subfamilia puede variar según la bibliografía consultada).
