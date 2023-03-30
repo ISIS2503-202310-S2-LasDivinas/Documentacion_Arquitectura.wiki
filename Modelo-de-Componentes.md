@@ -5,6 +5,7 @@
 Tanto el modelo de componentes, arriba expuesto, como el modelo de despliegue, se rediseñaron teniendo en mente la aplicación de las siguientes tácticas de arquitectura orientadas a favorecer la disponibilidad:
 - Detección: Se agrega un monitor para aplicar la táctica de votación, haciendo uso del patrón *Triple Modular Redundancy*. Se tendrán tres instancias, de forma que sea posible detectar una falla en caso que una de las instancias produzca resultados discordantes con las otras 2.
 - Corrección: Se usa la táctica *spare*, haciendo uso de Redundancia activo/activo (*Hot spare*). Además del componente principal, paralelamente se ejecutarán otros dos que procesan las mismas peticiones sincrónicamente. Así pues, si el principal falla, alguno de los redundantes completa las operaciones vigentes.
+
 Nótese que se realizan cambios únicamente en el modelo de componentes, debido a que es este el modelo del que depende la disponibilidad funcional, aquella que puede ser abordada haciendo uso de software y por ende la que nos ocupa en el curso
 
 ## Sprint 2: Modelo de componentes actualizado con estilo de arquitectura _3-Tier_
