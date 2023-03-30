@@ -16,7 +16,7 @@ ID | Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Difi
 1 | Creación de historias de usuario en sobrecarga| Escalabilidad | Como doctor cuando ingrese al sistema dado que el sistema esta funcionando en modo sobrecargado yo quiero crear historias clínicas. Permitiendo procesar  de 150 creaciones de historias clínicas a 250 durante dos horas. | Alta | Alta
 2 | Cambios a una historia clínica | Latencia | Yo como personal médico, dado que el sistema esta funcionando correctamente, quiero que al hacer cambios en la historia clínica de un paciente, esta operación se realice en menos de 1 segundo | Alta | Media
 
-## ASR originales
+## ASR Sprint 1
 
 ID | Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Dificultad para el desarrollador
 -- | -- | -- | -- | -- | --
