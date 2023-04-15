@@ -6,8 +6,8 @@ Líder: Federico Melo Barrero, 202021525, f.melo.
 
 ### Acceso rápido a entregables.
 
-- [ASR](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Backlog-ASRs#asr-seleccionados-para-Sprint-2)
-- [Decisiones de arquitectura para los ASR](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/)
+- [ASR Sprint-2](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Backlog-ASRs#asr-seleccionados-para-Sprint-2)
+- [Decisiones de arquitectura para los ASR](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Modelo-de-Despliegue#Sprint-2-Modelo-de-despliegue-actualizado-con-estilo-de-arquitectura-3-Tier)
 - [Diagrama de despliegue](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Modelo-de-Despliegue)
 - [Diagrama de componentes](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Modelo-de-Componentes)
 - Escenarios de prueba y análisis de resultados: [Experimento Sprint 2](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Experimento-Sprint-2)
