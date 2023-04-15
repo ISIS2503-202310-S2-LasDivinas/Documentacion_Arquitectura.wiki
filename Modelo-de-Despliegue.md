@@ -12,9 +12,8 @@ Se muestra el modelo de despliegue actualizado, orientado a los ASR seleccionado
 
 ![M  Despliegue](https://user-images.githubusercontent.com/85649102/226102318-b58ae9e8-140a-45c7-b67d-e93b7d48a761.png)
 
-Nótese que se hace uso de dos tácticas, en particular: 
-- Incremento de recursos mediante múltiples copias de procesamiento. La táctica se hace evidente en el diagrama mediante la existencia de varias instancias en las que se despliegan los mismos componentes.
-- Manejo de los recursos mediante priorización de eventos. En concreto, se priorizará la consulta y edición de historias médicas sobre cualquier otra operación o transacción en la aplicación.
+### Decisiones 
+Se hace uso de incremento de recursos mediante múltiples copias de procesamiento. La táctica se hace evidente en el diagrama mediante la existencia de varias instancias en las que se despliegan los mismos componentes. Para el balanceador de carga, se hace uso del algoritmo _Least Connections_. Esto se debe a que es bastante más eficiente que otros algoritmos alternativos tales como _Round Robin_. El algoritmo contempla la cantidad de conexiones que en un momento dado tiene cada una de las instancias de máquinas virtuales, lo cual permite que administre las peticiones de forma más eficiente y contribuya al cumplimiento de los seres seleccionados con las tres instancias utilizadas, en contraste con _Round Robin_ que simplemente intercala las peticiones en orden de llegada seleccionando una máquina diferente cada vez, lo cual no necesariamente lleva a una distribución óptima de los recursos de cada máquina.
 
 ## Sprint 1: Versión anterior del modelo de despliegue
 
