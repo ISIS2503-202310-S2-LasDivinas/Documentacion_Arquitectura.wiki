@@ -1,4 +1,6 @@
 ## Selección del Framework
+Decidimos usar Django, entre otras razones porque es un framework gratuito y de código abierto para Python que ofrece múltiples ventajas en comparación con otras tecnologías. En primer lugar, Django permite que el proceso de desarrollo finalice de manera rápida y eficiente, permite la autenticación de usuario, administración de contenido y permite escalar de forma rápida y flexible para satisfacer las demandas de alto tráfico. Dado que ya hemos tenido experiencia trabajando con Python, trabajar con Django nos brinda mayor facilidad.
+
 
 ## Selección de la herramienta
 
