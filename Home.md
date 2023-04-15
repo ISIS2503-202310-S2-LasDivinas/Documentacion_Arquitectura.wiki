@@ -16,7 +16,8 @@ A continuación se estipulan las reglas del equipo. Todos los integrantes se com
 - Establecer una comunicación eficiente por varios medios (principalmente WhatsApp) en dónde cada integrante se compromete a anunciar cualquier inconveniente y/o pregunta, de modo que todo el grupo esté enterado.
 - Establecer acuerdos para que el trabajo sea distribuido de acuerdo a la carga de cada estudiante. De tal manera que si una semana alguien tiene mucha carga, esa semana no tenga tanto trabajo por parte de esta clase y lo pueda reponer en semanas posteriores.
 
-### Indice
+### Estructura de la wiki
+![image](https://user-images.githubusercontent.com/88688814/232224600-86a4bbe9-6653-412b-a183-6e9b41f03195.png)
 * #### [Actas de Laboratorio](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Actas-de-Laboratorio)
 * #### [Documentación de Arquitectura](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Documentacion-de-Arquitectura)
 * #### [Sprints](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Sprints)
