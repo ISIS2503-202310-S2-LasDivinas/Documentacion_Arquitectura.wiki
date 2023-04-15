@@ -1,0 +1,7 @@
+## Selección del Framework
+
+## Selección de la herramienta
+
+Decidimos usar está aplicación ya que, al ser un framework de Python se adapta a el lenguaje que elegimos trabajar. Además, este permite crear una página web con sus componentes básicos sin necesidad de empezar a construirla desde cero, permitiéndonos manejar convenciones ya planteadas para realizar una mejor aplicación. Está aplicación además es capaz de recibir y responder peticiones HTTP y mapear urls de enpoints de la aplicación, lo cual va de acuerdo con los diagrama planteados. Al seguir un patrón MVT (Model View Template) django permite representar la cantidad de datos que queremos manejar, procesar las múltiples solicitudes que puedan llegar y, adicionalmente, nos permite definir la forma en la que el usuario interactúa con nuestra aplicación de forma sencilla y poco tediosa, además de permitirnos reutilizar estos templates de ser necesario. 
+Django nos permite poder crear nuestra aplicación basándonos directamente en el diagrama de componentes según el cual definimos tres capas (basándonos en la táctica de 3-tier), que son acordes con las capas que deberían usarse en las buenas prácticas de Django
+y permite que podamos corregir identificar fácilmente errores en la aplicación gracias a que reduce el acoplamiento del sistema
