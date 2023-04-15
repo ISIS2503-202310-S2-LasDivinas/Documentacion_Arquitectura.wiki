@@ -28,3 +28,8 @@ Se muestran a continuación los escenarios de pruebas diseñados para verificar 
 ![WhatsApp Image 2023-04-14 at 10 57 44 PM](https://user-images.githubusercontent.com/88801644/232181822-d1d3cfe3-2a93-4421-994a-5d798d7762f9.jpeg)
 ![WhatsApp Image 2023-04-14 at 10 58 42 PM](https://user-images.githubusercontent.com/88801644/232181840-fbd5722c-79cc-47ad-95f7-e1ae920aca86.jpeg)
 
+## Análisis de los resultados de prueba 
+
+### ASR de Desempeño
+
+### ASR de Escalabilidad
