@@ -1,7 +1,7 @@
 ## Escenario de pruebas diseñado
 
 Se muestran a continuación los escenarios de pruebas diseñados para verificar el cumplimiento de los ASR:
-![image](https://user-images.githubusercontent.com/88688814/232225765-fc7c0645-6cf1-42d1-b5c1-27cc172132ad.png)
+![image](https://user-images.githubusercontent.com/88688814/232225828-6d2e434f-3622-41c8-9174-bf49a8e13a21.png)
 
 ## Datos y resultados de las pruebas de carga 
 
