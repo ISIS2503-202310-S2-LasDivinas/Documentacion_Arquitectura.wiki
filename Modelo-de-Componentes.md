@@ -12,9 +12,9 @@ Se muestra el modelo de componentes actualizado, orientado a los ASR seleccionad
 
 ![M Componentes sin API](https://user-images.githubusercontent.com/88688814/228974325-13cd8262-f767-435e-b8d2-11f03a97515e.png)
 
-Aunque resulta poco evidente en el modelo de componentes, puesto que no es la vista idónea para representar eso (véase para este propósito el modelo de despliegue), el modelo se realiza pensando en dos tácticas, en particular: 
-- Incremento de recursos mediante múltiples copias de procesamiento. La táctica se hace evidente en el diagrama mediante la existencia de varias instancias en las que se despliegan los mismos componentes, más para aquellos que más demanda tienen.
-- Manejo de los recursos mediante priorización de eventos. En concreto, se priorizará la consulta y edición de historias médicas sobre cualquier otra operación o transacción en la aplicación.
+### Decisiones 
+Se hace uso de incremento de recursos mediante múltiples copias de procesamiento. Para el balanceador de carga, se hace uso del algoritmo _Least Connections_. Esto se debe a que es bastante más eficiente que otros algoritmos alternativos tales como _Round Robin_. El algoritmo contempla la cantidad de conexiones que en un momento dado tiene cada una de las instancias de máquinas virtuales, lo cual permite que administre las peticiones de forma más eficiente y contribuya al cumplimiento de los seres seleccionados con las tres instancias utilizadas, en contraste con _Round Robin_ que simplemente intercala las peticiones en orden de llegada seleccionando una máquina diferente cada vez, lo cual no necesariamente lleva a una distribución óptima de los recursos de cada máquina.
+
 
 ## Sprint 1: Versión anterior del modelo de despliegue
 
