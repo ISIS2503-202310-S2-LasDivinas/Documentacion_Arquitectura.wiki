@@ -6,3 +6,7 @@
 ![WhatsApp Image 2023-04-14 at 10 51 38 PM](https://user-images.githubusercontent.com/88801644/232181636-ba736547-37aa-4ee5-bc1b-cc344f7c465c.jpeg)
 
 ## Datos y resultados de las pruebas de carga del ASR de Escalabilidad
+
+![WhatsApp Image 2023-04-14 at 10 56 43 PM](https://user-images.githubusercontent.com/88801644/232181818-46bc7dfb-f8d3-4b79-8577-0329accc4432.jpeg)
+![WhatsApp Image 2023-04-14 at 10 57 15 PM](https://user-images.githubusercontent.com/88801644/232181821-8f47b41e-cc4d-4e07-b9c5-0eb6ecf498d0.jpeg)
+![WhatsApp Image 2023-04-14 at 10 57 44 PM](https://user-images.githubusercontent.com/88801644/232181822-d1d3cfe3-2a93-4421-994a-5d798d7762f9.jpeg)
