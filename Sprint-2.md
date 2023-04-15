@@ -5,9 +5,21 @@
 ![WhatsApp Image 2023-04-14 at 10 49 00 PM](https://user-images.githubusercontent.com/88801644/232181524-cd374a91-8490-4bbe-9245-9cf1e7d46a24.jpeg)
 ![WhatsApp Image 2023-04-14 at 10 51 38 PM](https://user-images.githubusercontent.com/88801644/232181636-ba736547-37aa-4ee5-bc1b-cc344f7c465c.jpeg)
 
-## Datos y resultados de las pruebas de carga del ASR de Escalabilidad
+## Datos y resultados de las pruebas de carga del ASR de Escalabilidad 
+### Durante
+![image](https://user-images.githubusercontent.com/85649102/232190332-914c900f-ec6c-41c0-b854-4a81c6c8da1d.png)
+![image](https://user-images.githubusercontent.com/85649102/232190356-c1768f5b-a747-4427-bb05-218f96224010.png)
+![image](https://user-images.githubusercontent.com/85649102/232190269-fe1d5155-4ac9-4e5d-b455-b204245a9f74.png)
+![image](https://user-images.githubusercontent.com/85649102/232190295-cefda0fa-ac21-4b43-baaf-a46ea7469ad2.png)
+![image](https://user-images.githubusercontent.com/85649102/232190319-cfbe466d-9b3e-467e-a114-b70c2dfe0c10.png)
+
+### Después
 
 ![WhatsApp Image 2023-04-14 at 10 56 43 PM](https://user-images.githubusercontent.com/88801644/232181818-46bc7dfb-f8d3-4b79-8577-0329accc4432.jpeg)
 ![WhatsApp Image 2023-04-14 at 10 57 15 PM](https://user-images.githubusercontent.com/88801644/232181821-8f47b41e-cc4d-4e07-b9c5-0eb6ecf498d0.jpeg)
 ![WhatsApp Image 2023-04-14 at 10 57 44 PM](https://user-images.githubusercontent.com/88801644/232181822-d1d3cfe3-2a93-4421-994a-5d798d7762f9.jpeg)
 ![WhatsApp Image 2023-04-14 at 10 58 42 PM](https://user-images.githubusercontent.com/88801644/232181840-fbd5722c-79cc-47ad-95f7-e1ae920aca86.jpeg)
+
+
+
+
