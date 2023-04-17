@@ -1,6 +1,6 @@
 ## ASR Sprint 3
 
-###Disponibilidad
+### Disponibilidad
 ID | Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Dificultad para el desarrollador
 -- | -- | -- | -- | -- | --
 1 | Detectar falla en la creación de una historia clínica | Disponibilidad | Yo como médico, dado que el sistema esté en funcionamiento normal, cuando ocurra una falla en la creación de una historia clínica, quiero que el sistema sea capaz de detectarla. Esto debe suceder en menos de 2 segundos. | Alta | Media
@@ -8,7 +8,7 @@ ID | Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Difi
 3 | Ocultar falla en la creación de una historia clínica | Disponibilidad | Yo como administrador del sistema, dado que el sistema esté en funcionamiento normalmente, cuando ocurra una falla en la creación de la historia clínica, quiero que el sistema sea capaz ocultarle al usuario la falla mientras se repara. | Media | Media
 4 | Enmascarar falla en la recuperación de la información de un paciente | Disponibilidad | Yo como dueño de WIDMY, dado que el sistema esté funcionando con normalidad, cuando no sea viable recuperar la información de algún paciente, deseo que el sistema enmascare la falla de forma que el usuario no la perciba. Esto debe suceder el 100% de las veces. | Media | Media
 
-###Seguridad
+### Seguridad
 ID | Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Dificultad para el desarrollador
 -- | -- | -- | -- | -- | --
 1 | Detectar edición de historias clínicas | Seguridad | Yo como administrador del sistema, dado que el sistema esté en funcionamiento normal, quiero que el sistema pueda detectar si cualquier usuario, que no esté autorizado por el paciente, está editando su historia. Esto debe suceder en menos de 1 segundo. | Alta | Media
