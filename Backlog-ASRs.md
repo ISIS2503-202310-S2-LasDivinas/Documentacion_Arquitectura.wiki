@@ -11,8 +11,8 @@ ID | Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Difi
 ### Seguridad
 ID | Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Dificultad para el desarrollador
 -- | -- | -- | -- | -- | --
-1 | Detectar edición de historias clínicas | Seguridad | Yo como administrador del sistema, dado que el sistema esté en funcionamiento normal, quiero que el sistema pueda detectar si cualquier usuario, que no esté autorizado por el paciente, está editando su historia. Esto debe suceder en menos de 1 segundo. | Alta | Media
-2 | Registrar usuario que crea historias clínicas | Seguridad | Yo como usuario del sistema, dado que el sistema se encuentre funcionando con normalidad, cuando se cree una historia clínica, quiero que quede registrado el usuario que la creó. Esto debe suceder en menos de un segundos después de enviada la petición. | Alta | Madia
+1 | Detectar edición de historias clínicas | Seguridad | Yo como administrador del sistema, dado que el sistema esté en funcionamiento normal, quiero que el sistema pueda detectar si cualquier usuario que no esté autorizado, está intentando editar su historia. Esto debe suceder en menos de 1 segundo. | Alta | Media
+2 | Registrar usuario que crea historias clínicas | Seguridad | Yo como usuario del sistema, dado que el sistema se encuentre funcionando con normalidad, cuando se cree una historia clínica, quiero que quede registrado el usuario que la creó. Esto debe suceder en menos de un segundo después de enviada la petición. | Alta | Madia
 
 ## ASR seleccionados para Sprint 2
 ID | Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Dificultad para el desarrollador
