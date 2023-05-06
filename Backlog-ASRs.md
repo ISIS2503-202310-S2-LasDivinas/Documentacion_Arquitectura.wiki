@@ -3,7 +3,7 @@
 ID | Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Dificultad para el desarrollador
 -- | -- | -- | -- | -- | --
 1 | Enmascarar falla en la lectura de una historia clínica | Disponibilidad | Yo como dueño de WIDMY, dado que el sistema esté en recuperación tras un fallo, quiero que sea viable continuar realizando consultas a historias clínicas sin que el sistema genere un mensaje de error, de forma que el usuario no perciba la falla. Esto debe suceder el 99.999% de las veces. | Media | Alta
-2 | Detectar edición de historias clínicas | Seguridad | Yo como administrador del sistema, dado que el sistema esté en funcionamiento normal, quiero que el sistema pueda detectar si cualquier usuario que no esté autorizado, está intentando editar su historia. Esto debe suceder el 100% de las veces. | Alta | Media
+2 | Detectar creación de historias clínicas | Seguridad | Yo como administrador del sistema, dado que el sistema esté en funcionamiento normal, quiero que el sistema pueda detectar si cualquier usuario que no esté autorizado, está intentando crear una historia. Esto debe suceder el 100% de las veces. | Alta | Media
 3 | Registrar usuario que crea historias clínicas | Seguridad | Yo como usuario del sistema, dado que el sistema se encuentre funcionando con normalidad, cuando se cree una historia clínica, quiero que quede registrado el usuario que la creó. Esto debe suceder el 100% de las veces. | Alta | Media
 
 ## ASR seleccionados para Sprint 2
