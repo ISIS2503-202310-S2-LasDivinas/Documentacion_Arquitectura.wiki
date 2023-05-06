@@ -9,7 +9,7 @@ Para comprobar que siempre que se intenta realizar una edición de historia clí
 ## ASR: Registrar usuario que crea historias clínicas
 
 Para cerciorarse que cuando un usuario crea una historia clínica se guarda el registro de quién y en qué momento realizó dicha creación, se diseñó el siguiente escenario de prueba:
-1. Se crea una nueva historia clínica. Se tienen en cuenta las restricciones impuestas por el ASR anterior, es decir, se realiza previamente el proceso de autenticación con un usuario que tiene el rol apropiado para crear historias clínicas.
+1. **Se crea una nueva historia clínica**. Se tienen en cuenta las restricciones impuestas por el ASR anterior, es decir, se realiza previamente el proceso de autenticación con un usuario que tiene el rol apropiado para crear historias clínicas.
 
 El resultado esperado esta prueba es que el identificador único del usuario, así como el identificador de la historia clínica que fue creada y la fecha de creación, sean cifradas simétricamente y queden almacenadas en un archivo de registro. El archivo se maneja en formato JSON. 
 
