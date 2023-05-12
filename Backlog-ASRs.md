@@ -2,8 +2,8 @@
 
 ID | Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Dificultad para el desarrollador
 -- | -- | -- | -- | -- | --
-1 | Notificar falla en instancia | Disponibilidad | Yo como administrador del sistema, dado que ocurra un fallo en el sistema, quiero ser notificado del mismo a través de un medio electrónico. Esto debe suceder en menos de 2 minutos después de ocurrido el fallo. | Media | Alta
-2 | Registrar usuario que crea historias clínicas | Seguridad <br> Confidencialidad | Yo como administrador del sistema, dado que el sistema se encuentre funcionando con normalidad, cuando se cree una historia clínica, quiero que el sistema almacene el registro de creación de forma tal que solo puedan leerlo usuarios autorizados. Esto debe suceder el 100% de las veces. | Alta | Media
+1 | Notificar falla en instancia | Disponibilidad | Yo como administrador del sistema, dado que ocurra un fallo en el sistema, quiero ser notificado del mismo a través de un medio electrónico. Esto debe suceder en menos de 2 minutos después de ocurrido el fallo. | Alta | Media
+2 | Registrar usuario que crea historias clínicas | Seguridad <br> Confidencialidad | Yo como administrador del sistema, dado que el sistema se encuentre funcionando con normalidad, cuando se cree una historia clínica, quiero que el sistema almacene el registro de creación de forma tal que solo puedan leerlo usuarios autorizados. Esto debe suceder el 100% de las veces. | Media | Alta
 3 | Impedir edición no autorizada de historias clínicas | Seguridad <br> Integridad | Yo como administrador del sistema, dado que el sistema esté en funcionamiento normal, quiero que el sistema impida que cualquier usuario que no esté autorizado, edite una historia clínica. Esto debe suceder el 100% de las veces. | Alta | Media
 
 ## ASR seleccionados para Sprint 2
