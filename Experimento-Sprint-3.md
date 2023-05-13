@@ -1,11 +1,13 @@
-## ASR 1: Notificar falla en instancia
+## Escenarios de prueba
+
+### ASR 1: Notificar falla en instancia
 
 Para comprobar que el ASR de notificar la falla en una instancia funciona de forma adecuada, se propone el siguiente escenario de prueba:
 
 1. **Detención de una instancia**. Manualmente se detiene la ejecución de una de las instancias de máquinas virtuales que ejecutan la aplicación. El resultado esperado de esta prueba es que a más tardar dos minutos después del fallo inducido se obtenga una notificación del mismo por correo electrónico.
 2. **Comprobación de la recepción de la notificación**. Se ingresa a alguno de los correos configurados para la recepción de la notificación tras la detección del fallo de alguna de las instancias en las que está desplegada la aplicación. Se comprueba que en dicho correo electrónico se tenga un mensaje referente a la falla detectada recién.
 
-## ASR 2: Impedir edición no autorizada de historias clínicas
+### ASR 2: Impedir edición no autorizada de historias clínicas
 
 Para comprobar que siempre que se intenta realizar una edición de historia clínica se utiliza la táctica de autenticación para evitar que actores no autorizados realicen esa acción, se diseñó el siguiente escenario de prueba, que consiste de tres momentos:
 
@@ -13,13 +15,14 @@ Para comprobar que siempre que se intenta realizar una edición de historia clí
 2. **Autenticación sin el rol apropiado**: Se realiza el proceso de autenticación, pero con una cuenta que no cuenta con el rol necesario para editar historias clínicas, en concreto, con una cuenta que no tiene el rol de médico. El resultado esperado de esta prueba es idéntico a la anterior: se espera obtener un mensaje que indica la falta autorización del usuario actual para realizar la acción que intenta.
 3. **Autenticación y rol apropiado**: Se realiza el proceso de autenticación con una cuenta que si tiene los permisos esperados para poder realizar la edición de historias clínicas, es decir, con una cuenta que tiene el rol de médico. El resultado esperado de esta prueba es que después de una autenticación exitosa, el usuario sea capaz de realizar la acción intentada.
 
-## ASR 3: Registrar confidencialmente creación de historias clínicas
+### ASR 3: Registrar confidencialmente creación de historias clínicas
 
 Para cerciorarse que cuando un usuario crea una historia clínica se guarda el registro de quién y en qué momento realizó dicha creación usando cifrado simétrico para conservar la confidencialidad, se diseñó el siguiente escenario de prueba:
 1. **Se crea una nueva historia clínica**. Se tienen en cuenta las restricciones impuestas por el ASR anterior, es decir, se realiza previamente el proceso de autenticación con un usuario que tiene el rol apropiado para crear historias clínicas. El resultado esperado de este paso es que el identificador único del usuario, así como el identificador de la historia clínica que fue creada y la fecha de creación, sean cifradas simétricamente y queden almacenadas en un archivo de registro. El archivo se maneja en formato JSON.
 2. **Se revisa el cifrado simétrico**. Se realiza la revisión de que el cifrado simétrico almacenado en el archivo JSON sea correcto. Se toma el cifrado simétrico y se realiza el proceso de descifrado, para corroborar que la información almacenada en el archivo de registro sí corresponde con el usuario y el momento en el que se creó la historia clínica.
 3. **Se consulta el registro de creación**. Una vez se ha concretado la creación de la historia clínica, se intenta consultar el registro de creación que debió haberse generado recién. Para ello, antes de la consulta, se realiza el proceso de autenticación con el rol de administrador de sistema, que es el único autorizado para consultar los registros. Una vez hecho eso, el resultado esperado de esta prueba es únicamente con el rol de administrador del sistema sea posible observar la información que se almacena con cada creación de cada historia clínica, que como mencionaba antes, es el identificador único del usuario que creó la historia, el identificador único de la historia clínica que fue creada y la fecha de creación de la historia clínica.
 
+## Análisis de resultados
 
 
 
