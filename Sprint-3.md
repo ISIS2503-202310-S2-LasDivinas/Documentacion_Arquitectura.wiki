@@ -1,7 +1,7 @@
 ### Acceso rápido a entregables.
 
 - [ASR Sprint-3](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Backlog-ASRs#asr-Sprint-3)
-- [Decisiones de arquitectura para los ASR](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Modelo-de-Componentes#Sprint-3-Modelo-de-componentes-actualizado)
+- [Decisiones de arquitectura para los ASR](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Tacticas-Sprint-3
 - [Diagrama de despliegue](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Modelo-de-Despliegue#Sprint-3-Modelo-de-despliegue-actualizado)
 - [Diagrama de componentes](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Modelo-de-Componentes#Sprint-3-Modelo-de-componentes-actualizado)
 - Escenarios de prueba y análisis de resultados: [Experimento Sprint 3](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Experimento-Sprint-3)
