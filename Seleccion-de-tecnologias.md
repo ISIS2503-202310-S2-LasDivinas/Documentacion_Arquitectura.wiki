@@ -11,6 +11,16 @@ y permite que podamos corregir identificar fácilmente errores en la aplicación
 
 Elegimos utilizar Auth0 para el proceso de autenticación en tanto que es gratis, ofrece documentación detallada que facilita la implementación de la autenticación en tu aplicación, permite integrar fácilmente diferentes proveedores de identidad, como Google o Facebook, provee una interfaz de administración intuitiva que te permite gestionar usuarios, roles y permisos de forma centralizada. Además, es una plataforma ampliamente reconocida, lo cual garantiza su buen funcionamiento.
 
+## Alternativas evaluadas
+
+### A Django
+
+Una alternativa popular al framework Django es Flask. Aunque Flask es ligero, flexible y ofrece gran libertad al desarrollador, Django proporciona una arquitectura sólida y bien definida, y cuenta con un ORM (Object-Relational Mapping) que facilita el manejo de las bases de datos sin incurrir en riesgos de seguridad.
+
+### A Auth0
+
+Una alternativa popular a Auth0 es Firebase Authentication, que también ofrece una solución de autenticación fácil de usar. Sin embargo, Auth0 se destaca como una opción superior por varias razones. Auth0 ofrece una mayor flexibilidad en términos de integración con diferentes proveedores de identidad, lo que permite a los usuarios autenticarse utilizando sus credenciales existentes. Además, Auth0 proporciona funciones de seguridad avanzadas, como la autenticación multifactor y el análisis de riesgos, que pueden mejorar la protección de tus aplicaciones
+
 # Sprint 2
 
 ## Selección del Framework Django
