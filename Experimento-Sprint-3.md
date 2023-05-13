@@ -66,7 +66,7 @@ Acto seguido, se revisa el log del JSON que almacena el registro de todas las hi
 
 ![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/263c740f-9df8-49d1-a850-abfa13895b26)
 
-Después, para corroborar que el cifrado almacenado en el JSON es correcto, se descifro dicho texto. Como se puede notar en la siguiente captura de pantalla, al descifrar el mensaje de texto se obtiene el id del usuario que creo la historia clínica, el rol de dicho usuario, la fecha de creación, y el id de la historia clínica creada. Estos datos coinciden con la historia clínica 89 y con el usuario "ana", quien creo la historia clínica.
+Posteriormente, para verificar la precisión del cifrado almacenado en el JSON, se procede a descifrar el texto correspondiente. Como se puede notar en la siguiente captura de pantalla, al descifrar el mensaje de texto se obtiene el id del usuario que creo la historia clínica, el rol de dicho usuario, la fecha de creación, y el id de la historia clínica creada. Estos datos coinciden con la historia clínica 89 y con el usuario "ana", quien creo la historia clínica.
 
 ![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/ae4eac3e-fdb7-48cd-b608-3860edf1b327)
 
