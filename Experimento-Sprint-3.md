@@ -37,9 +37,11 @@ Para cerciorarse que cuando un usuario crea una historia clínica se guarda el r
 
 ![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88688814/7673c35a-521d-45ee-8d14-793dc3ce2e4c)
 
+![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88688814/c734960c-f3dd-469a-89ce-cf03d732e268)
+
 ![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88688814/bec58e49-f8a6-4081-b5f6-0cf7716c085d)
 
-![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88688814/c734960c-f3dd-469a-89ce-cf03d732e268)
+
 
 
 ### ASR 2: Impedir edición no autorizada de historias clínicas
