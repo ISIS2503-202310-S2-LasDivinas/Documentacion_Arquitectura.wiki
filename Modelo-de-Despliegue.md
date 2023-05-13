@@ -1,6 +1,6 @@
 ## Sprint 3: Modelo de Despliegue actualizado
 
-![M Despliegue - Circuit breaker](https://user-images.githubusercontent.com/88688814/235550157-66f9f2dc-41e6-4402-bcbc-2e71ae4d0d2e.png)
+![M Despliegue - Sprint 3 coregido](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88688814/53b98ef5-4715-4fd5-ace0-8bdc32381909)
 
 El modelo de despliegue, arriba expuesto, está adecuado para posibilitar la aplicación de las siguientes tácticas de arquitectura orientadas a favorecer la disponibilidad y la seguridad de la aplicación:
 - Se usa la táctica *spare*, haciendo uso de Redundancia activo/activo (*Hot spare*). Además del componente principal, paralelamente se ejecutarán otros dos que procesan las mismas peticiones sincrónicamente. Así pues, si el principal falla, alguno de los redundantes completa las operaciones vigentes.
