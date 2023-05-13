@@ -31,7 +31,7 @@ Para cerciorarse que cuando un usuario crea una historia clínica se guarda el r
 ### ASR 1: Notificar falla en instancia
 
 
-
+### ASR 2: Impedir edición no autorizada de historias clínicas
 
 ![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88688814/3c92a710-8c51-48f8-a897-2581040aa826)
 
@@ -41,12 +41,6 @@ Para cerciorarse que cuando un usuario crea una historia clínica se guarda el r
 
 ![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88688814/bec58e49-f8a6-4081-b5f6-0cf7716c085d)
 
-
-
-
-### ASR 2: Impedir edición no autorizada de historias clínicas
-
-TODO
 
 ### ASR 3: Registrar confidencialmente creación de historias clínicas
 
@@ -59,6 +53,5 @@ TODO
 ![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/263c740f-9df8-49d1-a850-abfa13895b26)
 
 ![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/ae4eac3e-fdb7-48cd-b608-3860edf1b327)
-
 
 ![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/8e7b29a6-0c82-4f51-93bd-29aa20d892bf)
