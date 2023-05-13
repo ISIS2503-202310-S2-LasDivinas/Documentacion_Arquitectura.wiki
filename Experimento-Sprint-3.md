@@ -30,6 +30,7 @@ Para cerciorarse que cuando un usuario crea una historia clínica se guarda el r
 
 ### ASR 1: Notificar falla en instancia
 
+TODO
 
 ### ASR 2: Impedir edición no autorizada de historias clínicas
 
