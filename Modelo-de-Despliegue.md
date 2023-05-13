@@ -1,6 +1,6 @@
 ## Sprint 3: Modelo de Despliegue actualizado
 
-![M Despliegue - Sprint 3 coregido](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88688814/251bd2a2-fd58-4fd9-b595-b1437f42cfc3)
+![M Despliegue - Sprint 3 coregido](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88688814/07faf7e0-f781-4bbe-85eb-261caa3c3b1b)
 
 
 El modelo de despliegue, arriba expuesto, está adecuado para posibilitar la aplicación de las siguientes tácticas de arquitectura orientadas a favorecer la disponibilidad y la seguridad de la aplicación:
