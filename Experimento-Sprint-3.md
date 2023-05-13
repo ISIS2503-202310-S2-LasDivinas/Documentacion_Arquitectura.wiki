@@ -30,7 +30,13 @@ Para cerciorarse que cuando un usuario crea una historia clínica se guarda el r
 
 ### ASR 1: Notificar falla en instancia
 
-TODO
+Mientras se está corriendo la aplicación, se realiza la conexión por SSH a una de las instancias y se detiene su ejecución, simulando una caída en el servicio. 
+![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88688814/ff143f61-2cb1-480e-9bf9-3eb51af5c1b1)
+Nótese que en la imagen se detiene la ejecución a las 12:43:52 GMT.
+
+Posteriormente, se espera a la llegada del correo electrónico. En promedio, en las pruebas realizadas, el correo llega un minuto después de ocurrido el fallo. En este caso, el correo llegó a las 7:44 GMT-5 (hora colombiana, equivalente a 12:44 GMT), es decir, se demoró como máximo 68 segundos (en caso de que haya llegado a las 7:44:59 GMT-5).
+![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88688814/cc60887b-4f35-45a2-b9db-a1f2179b3f09)
+ 
 
 ### ASR 2: Impedir edición no autorizada de historias clínicas
 
