@@ -2,11 +2,7 @@
 
 ![M Componentes corregido - Sprint 3](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88688814/db1caadf-4b74-4097-97cb-d12be3eb8b55)
 
-El modelo de componentes, arriba expuesto, se rediseñó teniendo en mente la aplicación de las siguientes tácticas de arquitectura. Están orientadas a favorecer la disponibilidad y la seguridad:
-- Se usa la táctica *spare*, haciendo uso de Redundancia activo/activo (*Hot spare*). Además del componente principal, paralelamente se ejecutarán otros dos que procesan las mismas peticiones sincrónicamente. Así pues, si el principal falla, alguno de los redundantes completa las operaciones vigentes.
-- Se emplea un circuit breaker, que permita que la aplicación enmascare posibles fallos.
-- Se utiliza la táctica de autenticar actores, con el propósito de intentar garantizar que quien accede al sistema es quien dice ser.
-- Se hace uso de la tácitica de identificar actores, asignándoles un número único y registrando algunas de sus acciones de la mano de un log.
+El modelo de componentes, arriba expuesto, se rediseñó teniendo en mente la aplicación de las siguientes tácticas de arquitectura. Están orientadas a favorecer la disponibilidad y la seguridad: [Tacticas Sprint 3](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Tacticas-Sprint-3)
 
 ## Sprint 2: Modelo de componentes actualizado con estilo de arquitectura _3-Tier_
 
