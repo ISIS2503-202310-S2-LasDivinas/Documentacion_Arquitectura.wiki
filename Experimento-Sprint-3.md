@@ -22,8 +22,20 @@ Para cerciorarse que cuando un usuario crea una historia clínica se guarda el r
 2. **Se revisa el cifrado simétrico**. Se realiza la revisión de que el cifrado simétrico almacenado en el archivo JSON sea correcto. Se toma el cifrado simétrico y se realiza el proceso de descifrado, para corroborar que la información almacenada en el archivo de registro sí corresponde con el usuario y el momento en el que se creó la historia clínica.
 3. **Se consulta el registro de creación**. Una vez se ha concretado la creación de la historia clínica, se intenta consultar el registro de creación que debió haberse generado recién. Para ello, antes de la consulta, se realiza el proceso de autenticación con el rol de administrador de sistema, que es el único autorizado para consultar los registros. Una vez hecho eso, el resultado esperado de esta prueba es únicamente con el rol de administrador del sistema sea posible observar la información que se almacena con cada creación de cada historia clínica, que como mencionaba antes, es el identificador único del usuario que creó la historia, el identificador único de la historia clínica que fue creada y la fecha de creación de la historia clínica.
 
+## Implementación de la prueba
+
+[Sprint 3](https://github.com/ISIS2503-202310-S2-LasDivinas/Sprint-3)
+
 ## Análisis de resultados
 
+### ASR 1: Notificar falla en instancia
 
+TODO
 
+### ASR 2: Impedir edición no autorizada de historias clínicas
 
+TODO
+
+### ASR 3: Registrar confidencialmente creación de historias clínicas
+
+TODO
