@@ -52,14 +52,24 @@ Dado que la cuenta "juanse" no tiene el rol apropiado para editar historias clí
 
 ### ASR 3: Registrar confidencialmente creación de historias clínicas
 
+Primero, tras haberse autenticado con el usuario "ana", el cual posee el rol de "medico", se crea una historia clínica nueva. Esta cuenta con el id 89.
+
 ![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/ec53ec47-8904-4bf3-9e4a-37bf269595c7)
 
+En la siguiente captura de pantalla se puede evidenciar como la historia clínica recién creada queda registrada.
+
 ![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/73d394e7-e32b-452f-8406-904f2614eedc)
+
+Acto seguido, se revisa el log del JSON que almacena el registro de todas las historias clínicas creadas. Para esta prueba, se busca el registro de la historia clínica 89. A continuación, se evidencia que efectivamente el registro se encuentra almacenado en el log y esta cifrado.
 
 ![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/3a9b2bc7-1d48-40bd-a97b-984ef2999434)
 
 ![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/263c740f-9df8-49d1-a850-abfa13895b26)
 
+Después, para corroborar que el cifrado almacenado en el JSON es correcto, se descifro dicho texto. Como se puede notar en la siguiente captura de pantalla, al descifrar el mensaje de texto se obtiene el id del usuario que creo la historia clínica, el rol de dicho usuario, la fecha de creación, y el id de la historia clínica creada. Estos datos coinciden con la historia clínica 89 y con el usuario "ana", quien creo la historia clínica.
+
 ![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/ae4eac3e-fdb7-48cd-b608-3860edf1b327)
+
+Finalmente, se consulta el registro de creación de la aplicación. Para ello, primero el usuario debe autenticarse con una cuenta de rol "administrador", por lo cual se utilizo para la prueba el usuario "p4d8". Después de autenticarse, el administrador tiene la capacidad de visualizar el registro de historias clínicas que ha sido creado. La correspondencia entre los datos de la historia clínica número 89 y los datos descifrados en la captura de pantalla anterior se puede observar claramente en la imagen siguiente.
 
 ![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/8e7b29a6-0c82-4f51-93bd-29aa20d892bf)
