@@ -33,11 +33,19 @@ Para cerciorarse que cuando un usuario crea una historia clínica se guarda el r
 
 ### ASR 2: Impedir edición no autorizada de historias clínicas
 
+En primer lugar, se intenta realizar la edición de la historia clínica 678.
+
 ![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88688814/3c92a710-8c51-48f8-a897-2581040aa826)
+
+Dado que el usuario no se había autenticado previamente, el usuario es redirigido a la interfaz de login para que este pueda continuar.
 
 ![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88688814/7673c35a-521d-45ee-8d14-793dc3ce2e4c)
 
+Se realiza el proceso de autenticación, pero con una cuenta que no cuenta con el rol necesario para editar historias clínicas. En este caso, se usa la cuenta "juanse", el cual tiene el rol de enfermero. 
+
 ![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88688814/c734960c-f3dd-469a-89ce-cf03d732e268)
+
+Dado que la cuenta "juanse" no tiene el rol apropiado (medico) para editar historias clínicas, se obtiene el siguiente mensaje, lo cual demuestra el correcto funcionamiento de la autenticación de la aplicación. Este impide que un usuario que no tenga el rol de "medico" realice una edición en alguna historia clínica.
 
 ![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88688814/bec58e49-f8a6-4081-b5f6-0cf7716c085d)
 
