@@ -58,4 +58,7 @@ TODO
 
 ![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/263c740f-9df8-49d1-a850-abfa13895b26)
 
+![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/ae4eac3e-fdb7-48cd-b608-3860edf1b327)
+
+
 ![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/8e7b29a6-0c82-4f51-93bd-29aa20d892bf)
