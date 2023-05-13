@@ -50,4 +50,12 @@ TODO
 
 ### ASR 3: Registrar confidencialmente creación de historias clínicas
 
-TODO
+![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/ec53ec47-8904-4bf3-9e4a-37bf269595c7)
+
+![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/73d394e7-e32b-452f-8406-904f2614eedc)
+
+![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/3a9b2bc7-1d48-40bd-a97b-984ef2999434)
+
+![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/263c740f-9df8-49d1-a850-abfa13895b26)
+
+![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/8e7b29a6-0c82-4f51-93bd-29aa20d892bf)
