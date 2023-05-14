@@ -4,7 +4,7 @@ ID | Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Difi
 -- | -- | -- | -- | -- | --
 1 | -- | Facilidad de modificación | -- | -- | --
 2 | -- | Seguridad | -- | -- | --
-3 | -- | Desempeño | -- | -- | --
+3 | -- | Desempeño, latencia | -- | -- | --
 
 ## ASR Sprint 3
 
