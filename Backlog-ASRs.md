@@ -1,3 +1,11 @@
+## ASR Sprint 4
+
+ID | Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Dificultad para el desarrollador
+-- | -- | -- | -- | -- | --
+1 | -- | Facilidad de modificación | -- | -- | --
+2 | -- | Seguridad | -- | -- | --
+3 | -- | Desempeño | -- | -- | --
+
 ## ASR Sprint 3
 
 ID | Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Dificultad para el desarrollador
