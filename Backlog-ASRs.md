@@ -4,7 +4,7 @@ ID | Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Difi
 -- | -- | -- | -- | -- | --
 1 | -- | Facilidad de modificación | -- | -- | --
 2 | -- | Seguridad | -- | -- | --
-3 | -- | Desempeño, latencia | Yo como médico, dado que el sistema esté en funcionamiento normal, cuando desee consultar todas las historias clínicas en un periodo de tiempo dado, quiero poder visualizarlas junto con la información de cada una. Esto debe suceder en menos de 5 segundos. | Alta | Media
+3 | Consultar historias clínicas | Desempeño, latencia | Yo como médico, dado que el sistema esté en funcionamiento normal, cuando desee consultar todas las historias clínicas en un periodo de tiempo dado, quiero poder visualizarlas junto con la información de cada una. Esto debe suceder en menos de 5 segundos. | Alta | Media
 
 ## ASR Sprint 3
 
