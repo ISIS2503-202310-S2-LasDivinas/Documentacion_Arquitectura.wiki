@@ -4,7 +4,7 @@ ID | Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Difi
 -- | -- | -- | -- | -- | --
 1 | -- | Facilidad de modificación | -- | -- | --
 2 | Impedir edición no autorizada de historias clínicas | Seguridad <br> Integridad | Yo como administrador del sistema, dado que el sistema esté en funcionamiento normal, quiero que el sistema impida que cualquier usuario que no esté autorizado, edite una historia clínica. Esto debe suceder el 100% de las veces. | Alta | Media
-3 | -- | Seguridad | -- | -- | --
+3 | Defenderse de ataques SQL | Seguridad | Yo como administrador del sistema quiero que, si alguien intenta realizar un ataque de inyección de SQL para eliminar una historia clínica, el sistema sea capaz evitar que este ataque sea efectivo. Esto debe suceder el 100% de las veces. | Alta | Media
 4 | Consultar historias clínicas | Desempeño, latencia | Yo como médico, dado que el sistema esté en funcionamiento normal, cuando desee consultar todas las historias clínicas en un periodo de tiempo dado, quiero poder visualizarlas junto con la información de cada una. Esto debe suceder en menos de 5 segundos. | Alta | Media
 
 ## ASR Sprint 3
