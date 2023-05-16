@@ -1,7 +1,10 @@
+## Sprint 4: Modelo de Despliegue con Microservicios
+
+![M Despliegue - Sprint 4](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88688814/1e672421-9a9d-4a76-ade1-21213431606d)
+
 ## Sprint 3: Modelo de Despliegue actualizado
 
 ![M Despliegue - Sprint 3 coregido](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88688814/07faf7e0-f781-4bbe-85eb-261caa3c3b1b)
-
 
 El modelo de despliegue, arriba expuesto, está adecuado para posibilitar la aplicación de las siguientes tácticas de arquitectura orientadas a favorecer la disponibilidad y la seguridad de la aplicación:
 [Tacticas Sprint 3](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Tacticas-Sprint-3)
