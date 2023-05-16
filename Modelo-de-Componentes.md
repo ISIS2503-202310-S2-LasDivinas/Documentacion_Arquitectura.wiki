@@ -1,3 +1,9 @@
+## Sprint 4: Modelo de componentes
+
+
+![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/c8a7481d-a96a-4591-bc6d-f925216a5417)
+
+
 ## Sprint 3: Modelo de componentes actualizado
 
 ![M Componentes corregido - Sprint 3](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88688814/db1caadf-4b74-4097-97cb-d12be3eb8b55)
