@@ -2,10 +2,9 @@
 
 ID | Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Dificultad para el desarrollador
 -- | -- | -- | -- | -- | --
-1 | -- | Facilidad de modificación | -- | -- | --
+1 |  | Facilidad de modificación |Yo como gerente de TI de WIDMY, dado que el sistema se encuentre funcionando con normalidad, en caso de que sea necesario corregir un bug en unos de los componentes, debe ser posible realizarla sin modificar el resto. Esto debe suceder en menos de 7 horas hombre. | Alta | Media  
 2 | Impedir edición no autorizada de historias clínicas | Seguridad <br> Integridad | Yo como administrador del sistema, dado que el sistema esté en funcionamiento normal, quiero que el sistema impida que cualquier usuario que no esté autorizado, edite una historia clínica. Esto debe suceder el 100% de las veces. | Alta | Media
-3 | Defenderse de ataques SQL | Seguridad | Yo como administrador del sistema quiero que, si alguien intenta realizar un ataque de inyección de SQL para eliminar una historia clínica, el sistema sea capaz evitar que este ataque sea efectivo. Esto debe suceder el 100% de las veces. | Alta | Media
-4 | Consultar historias clínicas | Desempeño, latencia | Yo como médico, dado que el sistema esté en funcionamiento normal, cuando desee consultar todas las historias clínicas en un periodo de tiempo dado, quiero poder visualizarlas junto con la información de cada una. Esto debe suceder en menos de 5 segundos. | Alta | Media
+3 | Consultar historias clínicas | Desempeño, latencia | Yo como médico, dado que el sistema esté en funcionamiento normal, cuando desee consultar todas las historias clínicas de los pacientes con RH negativo entre los 14 y 26 años en un periodo de tiempo dado, quiero poder visualizarlas junto con la información de cada una. Esto debe suceder en menos de 3 segundos. | Alta | Media
 
 ## ASR Sprint 3
 
