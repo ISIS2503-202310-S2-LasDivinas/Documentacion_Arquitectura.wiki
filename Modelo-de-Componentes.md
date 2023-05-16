@@ -1,8 +1,6 @@
 ## Sprint 4: Modelo de componentes
 
-
-![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/c8a7481d-a96a-4591-bc6d-f925216a5417)
-
+![M Componentes WIDMY - Sprint 4](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/9b393cb3-7f85-4358-8a66-e5ce213a1dab)
 
 ## Sprint 3: Modelo de componentes actualizado
 
