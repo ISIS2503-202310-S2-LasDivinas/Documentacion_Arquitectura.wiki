@@ -1,4 +1,4 @@
-## Sprint 4: Modelo de componentes
+## Sprint 4: Modelo de componentes con microservicios
 
 ![M Componentes WIDMY - Sprint 4](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/9b393cb3-7f85-4358-8a66-e5ce213a1dab)
 
