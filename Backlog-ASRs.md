@@ -4,7 +4,7 @@ ID | Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Difi
 -- | -- | -- | -- | -- | --
 1 | Corregir Bug de forma aislada | Facilidad de modificación |Yo como gerente de TI de WIDMY, dado que el sistema se encuentre funcionando con normalidad, en caso de que sea necesario corregir un bug en el componente de historias clínicas, debe ser posible realizar la corrección sin modificar el resto de componentes. Esto debe suceder en menos de 7 horas hombre. | Media | Alta
 2 | Impedir creación no autorizada de historias clínicas | Seguridad <br> Integridad | Yo como administrador del sistema, dado que el sistema esté en funcionamiento normal, quiero que el sistema impida que cualquier usuario que no esté autorizado, cree una historia clínica. Esto debe suceder el 100% de las veces. | Alta | Media
-3 | Consultar historias clínicas | Desempeño, latencia | Yo como médico, dado que el sistema esté en funcionamiento normal, cuando desee consultar la información de los pacientes prioritarios, mayores de edad, con obesidad u obesidad mórbida, quiero poder visualizarla. Esto debe suceder en menos de 1 segundo. | Media | Alta
+3 | Consultar historias clínicas | Desempeño, latencia | Yo como médico, dado que el sistema esté en funcionamiento normal, cuando desee consultar la información de los pacientes prioritarios, mayores de edad, que padecen de obesidad u obesidad mórbida, quiero poder visualizarla. Esto debe suceder en menos de 1 segundo. | Media | Alta
 
 ## ASR Sprint 3
 
