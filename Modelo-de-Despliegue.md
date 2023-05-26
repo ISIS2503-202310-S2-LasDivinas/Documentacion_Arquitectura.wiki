@@ -1,6 +1,6 @@
 ## Sprint 4: Modelo de Despliegue con Microservicios
 
-![M Despliegue - Sprint 4](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88688814/1e672421-9a9d-4a76-ade1-21213431606d)
+![M Despliegue - Sprint 4](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88688814/09e6c35d-05b8-4c18-ab88-aed72fd1b867)
 
 ## Sprint 3: Modelo de Despliegue actualizado
 
