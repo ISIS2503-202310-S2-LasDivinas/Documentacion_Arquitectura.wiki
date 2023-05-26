@@ -12,8 +12,11 @@ Para comprobar que siempre que se intenta realizar una creación de historia cl�
 2. **Autenticación sin el rol apropiado**: Se realiza el proceso de autenticación, pero con una cuenta que no cuenta con el rol necesario para crear historias clínicas, en concreto, con una cuenta que no tiene el rol de médico. El resultado esperado de esta prueba es idéntico a la anterior: se espera obtener un mensaje que indica la falta autorización del usuario actual para realizar la acción que intenta.
 3. **Autenticación y rol apropiado**: Se realiza el proceso de autenticación con una cuenta que si tiene los permisos esperados para poder realizar la creación de historias clínicas, es decir, con una cuenta que tiene el rol de médico. El resultado esperado de esta prueba es que después de una autenticación exitosa, el usuario sea capaz de realizar la acción intentada.
 
-### ASR 3: Consultar historias clínicas
+### ASR 3: Consultar información
 
+Se toma el peor caso posible: que todos los 50.000 pacientes que actualmente se encuentran afiliados a Widmy satisfagan el filtro. 
+
+Se realiza múltiples veces la consulta sobre una base de datos en donde la totalidad de los pacientes satisface el filtro y se comprueba que la latencia sea inferior a 1 segundo.
 
 
 ## Implementación de la prueba
