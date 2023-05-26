@@ -2,7 +2,7 @@
 
 ### ASR 1: Corregir Bug de forma aislada
 
-
+NO se usa escenario de prueba.
 
 ### ASR 2: Impedir creación no autorizada de historias clínicas
 
