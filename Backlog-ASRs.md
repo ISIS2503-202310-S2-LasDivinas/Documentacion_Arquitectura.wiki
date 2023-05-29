@@ -6,6 +6,7 @@ ID | Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Difi
 2 | Impedir creación no autorizada de historias clínicas | Seguridad <br> Integridad | Yo como administrador del sistema, dado que el sistema esté en funcionamiento normal, quiero que el sistema impida que cualquier usuario que no esté autorizado, cree una historia clínica. Esto debe suceder el 100% de las veces. | Alta | Media
 3 | Consultar historias clínicas | Desempeño, latencia | Yo como médico, dado que el sistema esté en funcionamiento normal, cuando desee consultar la información de los pacientes prioritarios, mayores de edad, que padecen obesidad tipo I, II o III, quiero poder visualizarla. Esto debe suceder en menos de 1 segundo. | Media | Alta
 
+<b>f</b>
 ## ASR Sprint 3
 
 ID | Nombre | Atributo de calidad | Enunciado | Prioridad para el cliente | Dificultad para el desarrollador
