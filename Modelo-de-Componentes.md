@@ -1,6 +1,5 @@
 ## Sprint 4: Modelo de componentes con microservicios
-![M Componentes WIDMY - Sprint 4](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88688814/6153d436-1efc-4dff-929f-4fdb2c38e009)
-
+![M Componentes WIDMY - Sprint 4](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88688814/b3ab293e-e0ca-4976-97f6-6fb0586a1786)
 
 ## Sprint 3: Modelo de componentes actualizado
 
