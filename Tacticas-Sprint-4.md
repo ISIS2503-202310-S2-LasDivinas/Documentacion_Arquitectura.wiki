@@ -10,7 +10,8 @@
 
 - **Autenticar actores**: Se utiliza autenticación con el fin de garantizar que el usuario que está ingresando al sistema es quien dice ser: identificar su identidad.
 - Con eso, se usa la táctica de **autorizar actores**: Con base en la identidad, se le asignan permisos de que puede o no hacer.
-- Se hace uso de un access token que mantiene la información del usuario que ha iniciado sesión.
+- Se hace uso de un Access token que mantiene la información del usuario que ha iniciado sesión.
+
 ![image](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/85649102/5dec9d75-bac5-42fb-a7a1-cb6af78b7544)
 
 ## Desempeño, Latencia de la base de datos
