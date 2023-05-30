@@ -2,11 +2,15 @@
 
 ## Facilidad de modificación
 
-- Se utiliza el patrón de despliegue de instancia de (micro)servicio por máquina virtual. 
+- Se utiliza el patrón de despliegue de instancia de (micro)servicio por máquina virtual: [Service Instance per VM](https://microservices.io/patterns/deployment/service-per-vm.html).
+- Se utiliza el patrón de base de datos por (micro)servicio: [Database per Service](https://microservices.io/patterns/data/database-per-service.html)
 - El microservicio de historias clínicas expone a los demás únicamente un API, con servicios ya definidos, por lo que cualquier bug que ocurra en su lógica se soluciona modificando únicamente el microservicio de historias clínicas. No afecta la interacción con los demás microservicios, estos siguen llamando las mismas funciones de su API de la misma manera. (Diferente sería el caso en el que por ejemplo se añadiera un nuevo servicio al API de historias clínicas, ahí sí sería necesario modificar otros componentes, pero no para arreglar un bug.).
 
 ## Seguridad, Integridad
 
+- **Autenticar actores**: Se utiliza autenticación con el fin de garantizar que el usuario que está ingresando al sistema es quien dice ser: identificar su identidad.
+- Con eso, se usa la táctica de **autorizar actores**: Con base en la identidad, se le asignan permisos de que puede o no hacer.
+- Se hace uso de un access token que mantiene la información del usuario que ha iniciado sesión.
 - API Gateway
 - Access Token
 - **Autenticar actores**: Se utiliza autenticación con el fin de garantizar que el usuario que está ingresando al sistema es quien dice ser: identificar su identidad.
