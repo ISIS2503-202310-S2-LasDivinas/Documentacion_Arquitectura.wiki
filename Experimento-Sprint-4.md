@@ -24,3 +24,9 @@ Se realizan pruebas en Jmeter para comprobar que se satisface el ASR tras usar l
 ## Implementación de la prueba
 
 [Sprint 4](https://github.com/ISIS2503-202310-S2-LasDivinas/Sprint-4)
+
+### ASR 3: Consultar información
+
+En primer lugar, se presenta a continuación la información utilizada para las pruebas realizadas en Jmeter. Se realiza un GET al servidor de Kong del API Gateway, específicamente en la ruta de pacientes prioritarios que cumplen con los requisitos de la consulta del ASR (prioritario18):
+ 
+![WhatsApp Image 2023-05-31 at 12 06 05 AM](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/assets/88801644/bf9d35b9-ce97-40c7-8e0b-5e36246d6f75)
