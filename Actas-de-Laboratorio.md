@@ -20,5 +20,4 @@
 ### Sprint 4
 #### [Acta 22/05/23](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Acta-22-05-23)
 #### [Acta 27/05/23](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Acta-27-05-23)
-[//]: # " #### [Acta 09/11/18](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Acta-09-11-18)"
-[//]: # " #### [Acta 16/11/18](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Acta-16-11-18)"
+#### [Acta 30/05/23](https://github.com/ISIS2503-202310-S2-LasDivinas/Documentacion_Arquitectura/wiki/Acta-30-05-23)
