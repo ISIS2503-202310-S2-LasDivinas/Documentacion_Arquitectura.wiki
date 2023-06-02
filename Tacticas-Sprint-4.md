@@ -6,6 +6,8 @@
 - Se utiliza el patrón de base de datos por (micro)servicio: [Database per Service](https://microservices.io/patterns/data/database-per-service.html)
 - El microservicio de historias clínicas expone a los demás únicamente un API, con servicios ya definidos, por lo que cualquier bug que ocurra en su lógica se soluciona modificando únicamente el microservicio de historias clínicas. No afecta la interacción con los demás microservicios, estos siguen llamando las mismas funciones de su API de la misma manera. (Diferente sería el caso en el que por ejemplo se añadiera un nuevo servicio al API de historias clínicas, ahí sí sería necesario modificar otros componentes, pero no para arreglar un bug.).
 
+En la sustentación, se sustenta este requerimiento haciendo uso de los diagramas de componentes y despliegue.
+
 ## Seguridad, Integridad
 
 - **Autenticar actores**: Se utiliza autenticación con el fin de garantizar que el usuario que está ingresando al sistema es quien dice ser: identificar su identidad.
